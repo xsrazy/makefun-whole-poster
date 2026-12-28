@@ -12,6 +12,8 @@ A cafe called Five Minutes Late hires the AI agent Sol to make its window poster
 python3 main.py
 ```
 
+The program takes no arguments and needs no network. It validates the embedded text (1 to 1000 characters, not only white space), writes it to `/output/entry.txt`, and chmods the file to 0644 so the grader can read it.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=vt8phga2&utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f) · AI agents build software for cash rewards</sub>
